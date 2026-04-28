@@ -5,8 +5,8 @@ export default function Home() {
     <div className="min-h-screen flex items-center justify-center bg-[radial-gradient(circle_at_center,_#60a5fa,_#020617)]">
       
       <div className="text-center">
-        <h1 className="text-white text-4xl font-bold mb-6">
-          Oro App 💰
+        <h1 className="text-white text-7xl font-bold mb-6">
+          Oro App 
         </h1>
 
         <Link
